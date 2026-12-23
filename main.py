@@ -17,6 +17,7 @@ ENTRY = (
 )
 
 
+# Gate: exactly one line, 1-160 chars, no BOM, no edge whitespace.
 def validate(text: str) -> None:
     # Gate checks mirroring the sealed scorer: one line, 1-160 chars.
     if text.startswith("﻿"):
